@@ -1,0 +1,8 @@
+lab3.pattenrs.DocumentGenerationSystem
+lab3.pattenrs.SmartHomeSimulation
+lab3.pattenrs.ReportTemplate
+lab3.pattenrs.IoTDevice
+lab3.pattenrs.SmartLight
+lab3.pattenrs.ArticleTemplate
+lab3.pattenrs.BrochureTemplate
+lab3.pattenrs.DocumentTemplate
